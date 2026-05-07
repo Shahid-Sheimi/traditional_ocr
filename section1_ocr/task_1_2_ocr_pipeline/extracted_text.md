@@ -1,0 +1,3 @@
+# Extracted Plain English Text
+
+Once upon a time there was a little tadpole who was scared of the dark. The family went to bed at 8:00. The family went to sleep but Tadpole got scared of the dark and was out of bed. He turned on the bright light and ran through the house, waking his family. Hey there, the second time Tadpole went outside, he had a bump. Tadpole ran and told his family they got out on time.

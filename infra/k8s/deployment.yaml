@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ocr-pipeline
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: ocr-pipeline
+  template:
+    metadata:
+      labels:
+        app: ocr-pipeline
+    spec:
+      containers:
+      - name: ocr-pipeline
+        image: ocr-pipeline:latest
+        ports:
+        - containerPort: 8080
